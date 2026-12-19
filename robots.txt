@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+# Замените YOUR-DOMAIN на ваш домен после публикации
+Sitemap: https://YOUR-DOMAIN/sitemap.xml
